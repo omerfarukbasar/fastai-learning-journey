@@ -1,0 +1,17 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# FastAI data cache
+~/.fastai/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Conda environment
+fastai/
